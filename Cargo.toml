@@ -1,6 +1,6 @@
 [package]
 name = "tauri-plugin-display-manager"
-version = "2.0.0"
+version = "2.0.1"
 authors = [ "Joaquin (Pato) Decima <jdecima@vasak.net.ar>", "Vasak Group" ]
 description = "A Tauri plugin for per-monitor brightness (backlight through sysfs and logind, external screens through DDC/CI) and night light settings on Linux."
 edition = "2021"
