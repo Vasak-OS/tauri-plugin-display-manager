@@ -1,6 +1,6 @@
 {
   "name": "@vasakgroup/plugin-display-manager",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "author": "Joaquin (Pato) Decima <jdecima@vasak.net.ar>",
   "description": "A Tauri plugin for per-monitor brightness (backlight through sysfs and logind, external screens through DDC/CI) and night light settings on Linux.",
   "license": "GPL-3.0-or-later",
@@ -28,13 +28,13 @@
     "pretest": "bun run build"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.12.1"
+    "@tauri-apps/api": "^2.13.0"
   },
   "devDependencies": {
-    "@rollup/plugin-typescript": "^12.3.0",
-    "rollup": "^4.63.5",
+    "@rollup/plugin-typescript": "^12.3.1",
+    "rollup": "^4.70.1",
     "typescript": "^5.9.3",
-    "tslib": "^2.8.1"
+    "tslib": "^2.9.1"
   },
   "vasak": {
     "bibliotecasAtrasadas": {
